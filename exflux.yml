@@ -36,6 +36,9 @@ sniffer:
     - "dlg.io.mi.com"
     - "+.push.apple.com"
 
+hosts:
+  tailscale.zenithconsulting.cn: 138.2.108.236
+
 dns:
   enable: true
   ipv6: false
@@ -56,6 +59,8 @@ dns:
     +.raptorsolutions.lan:
       - 10.0.20.2
     cpa.zenithconsulting.cn:
+      - tls://223.5.5.5:853
+    tailscale.zenithconsulting.cn:
       - tls://223.5.5.5:853
     "geosite:cn,private":
       - tls://223.5.5.5:853
