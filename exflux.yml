@@ -50,7 +50,6 @@ dns:
     - "https://8.8.8.8/dns-query#🚀 节点选择"
   proxy-server-nameserver:
     - https://47.240.81.250:8053/dns-query/9c9807cdde6ae9b529b805e49f9b208e13aaec46595339b1
-    - tls://223.5.5.5:853
   nameserver-policy:
     +.huyuanzhe.family:
       - 10.0.0.4
