@@ -66,6 +66,7 @@ dns:
     - "+.huyuanzhe.family"
     - "+.mynetname.net"
     - "+.zenithconsulting.cn"
+    - "+.tailnet.internal"
     - "+.iroh.link"
     - "+.relay.zedra.dev"
     - "proariaden927861.exzxwmrbnedyoldwod.com"
@@ -99,6 +100,15 @@ dns:
 proxies:
   - name: dns-out
     type: dns
+  # Headscale 组网出站（需 standard 版内核；首次使用时在日志/组网界面
+  # 拿到注册链接后批准一次，身份保存在本地 state-dir，无需 auth-key）
+  - name: headscale
+    type: tailscale
+    control-url: https://tailscale.zenithconsulting.cn
+    state-dir: ./tailscale
+    ephemeral: false
+    accept-routes: true
+    udp: true
 
 proxy-groups:
   - name: "🚀 节点选择"
@@ -393,6 +403,8 @@ rules:
   - "AND,((DST-PORT,53),(IP-CIDR,8.8.4.4/32,no-resolve)),dns-out"
 
   # 2. 个人私有网络及穿透
+  - "IP-CIDR,100.64.0.0/10,headscale,no-resolve"
+  - "DOMAIN-SUFFIX,tailnet.internal,headscale"
   - "RULE-SET,personal,🎯 全球直连"
   - "RULE-SET,personal-proxy,📲 个人服务"
   - "RULE-SET,private,🎯 全球直连"
