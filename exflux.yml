@@ -36,9 +36,6 @@ sniffer:
     - "dlg.io.mi.com"
     - "+.push.apple.com"
 
-hosts:
-  tailscale.zenithconsulting.cn: 138.2.108.236
-
 dns:
   enable: true
   ipv6: false
