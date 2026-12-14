@@ -72,6 +72,8 @@ dns:
     - "+.mynetname.net"
     - "+.zenithconsulting.cn"
     - "+.tailnet.internal"
+    - "+.tailscale.com"
+    - "+.ts.net"
     - "+.iroh.link"
     - "+.relay.zedra.dev"
     - "proariaden927861.exzxwmrbnedyoldwod.com"
