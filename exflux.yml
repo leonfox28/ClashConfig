@@ -109,6 +109,7 @@ proxies:
     ephemeral: false
     accept-routes: true
     udp: true
+    dialer-proxy: "🚀 节点选择"
 
 proxy-groups:
   - name: "🚀 节点选择"
