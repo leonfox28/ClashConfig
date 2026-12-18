@@ -60,7 +60,34 @@ dns:
       - 10.0.20.2
     cpa.zenithconsulting.cn:
       - tls://223.5.5.5:853
-    "geosite:googlefcm":
+    "mtalk.google.com":
+      - "https://1.1.1.1/dns-query#📢 谷歌FCM"
+      - "https://8.8.8.8/dns-query#📢 谷歌FCM"
+    "mtalk4.google.com":
+      - "https://1.1.1.1/dns-query#📢 谷歌FCM"
+      - "https://8.8.8.8/dns-query#📢 谷歌FCM"
+    "alt1-mtalk.google.com":
+      - "https://1.1.1.1/dns-query#📢 谷歌FCM"
+      - "https://8.8.8.8/dns-query#📢 谷歌FCM"
+    "alt2-mtalk.google.com":
+      - "https://1.1.1.1/dns-query#📢 谷歌FCM"
+      - "https://8.8.8.8/dns-query#📢 谷歌FCM"
+    "alt3-mtalk.google.com":
+      - "https://1.1.1.1/dns-query#📢 谷歌FCM"
+      - "https://8.8.8.8/dns-query#📢 谷歌FCM"
+    "alt4-mtalk.google.com":
+      - "https://1.1.1.1/dns-query#📢 谷歌FCM"
+      - "https://8.8.8.8/dns-query#📢 谷歌FCM"
+    "alt5-mtalk.google.com":
+      - "https://1.1.1.1/dns-query#📢 谷歌FCM"
+      - "https://8.8.8.8/dns-query#📢 谷歌FCM"
+    "alt6-mtalk.google.com":
+      - "https://1.1.1.1/dns-query#📢 谷歌FCM"
+      - "https://8.8.8.8/dns-query#📢 谷歌FCM"
+    "alt7-mtalk.google.com":
+      - "https://1.1.1.1/dns-query#📢 谷歌FCM"
+      - "https://8.8.8.8/dns-query#📢 谷歌FCM"
+    "alt8-mtalk.google.com":
       - "https://1.1.1.1/dns-query#📢 谷歌FCM"
       - "https://8.8.8.8/dns-query#📢 谷歌FCM"
     "geosite:cn,private":
